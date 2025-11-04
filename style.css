@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    background-image: url(https://i0.wp.com/9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-pro-max-headshot.jpg?resize=1200%2C628&quality=82&strip=all&ssl=1);
+    /* background-size: cover; */
+    /* background-position: center; */
+    background-repeat: no-repeat;
+}
+nav{
+    height: 44px;
+    width: 100%;
+    background-color: rgb(27, 26, 26);
+    justify-content: center;
+}
+ul{
+    display: flex;
+    /* text-decoration: none; */
+    list-style: none;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    color: white;
+}
+li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+li a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 100;
+    justify-content: center;
+}
